@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    tools:context=".RegisterActivity"
+    android:background="#FFF176"
+    >
+
+    <ImageView
+        android:id="@+id/profileImage"
+        android:layout_width="360dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center"
+        android:background="@drawable/wuthering_waves___18_07_2025_11_19_19_am"
+        android:padding="2dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/wuthering_waves___22_06_2025_9_53_12_pm" />
+
+
+    <EditText
+        android:id="@+id/emailEditText"
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:layout_marginBottom="8dp"
+        android:hint="Email"
+        android:inputType="textEmailAddress" />
+
+
+    <EditText
+        android:id="@+id/passwordEditText"
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:layout_marginBottom="16dp"
+        android:hint="Password (min. 6 characters)"
+        android:inputType="textPassword" />
+
+
+<Button
+android:id="@+id/registerButton"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:text="Register" />
+
+    <ImageView
+        android:id="@+id/bottomImage"
+        android:layout_width="339dp"
+        android:layout_height="150dp"
+        android:layout_marginTop="20dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/wuthering_waves___18_07_2025_11_19_19_am" />
+
+
+    </LinearLayout>
